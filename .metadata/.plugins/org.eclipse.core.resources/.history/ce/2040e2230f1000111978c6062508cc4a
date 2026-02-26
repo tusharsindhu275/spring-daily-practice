@@ -1,0 +1,5 @@
+package com.kodnest.Project.repositories;
+
+public interface UserRepository {
+
+}

@@ -1,0 +1,5 @@
+package com.kodnest.Project.entities;
+
+public class User {
+
+}

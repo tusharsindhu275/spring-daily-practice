@@ -1,0 +1,5 @@
+package com.Kodnest.Project.dto;
+
+public class LoginRequest {
+
+}
